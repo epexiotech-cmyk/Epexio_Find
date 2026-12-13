@@ -1,0 +1,63 @@
+[1125/075640.575:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/075940.245:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/075940.253:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/075940.290:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/075940.291:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/075950.968:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/080011.750:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/080011.754:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/080011.792:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/080011.792:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/082242.882:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/082546.480:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/082546.487:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/082546.530:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/082546.530:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/084746.414:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1125/084746.422:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/084746.464:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1125/084746.464:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1204/103159.958:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1204/103159.960:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1204/103200.014:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1204/103200.014:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1204/103352.767:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1204/103352.767:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1204/103352.818:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1204/103352.818:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1205/111856.983:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1205/111857.084:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1205/111857.084:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1205/111857.084:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/083338.295:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/083338.295:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/083338.362:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/083338.362:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/083527.802:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/083527.802:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/083527.854:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/083527.855:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/084448.411:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/084448.411:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/084448.468:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/084448.468:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/091304.347:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/091304.347:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/091304.427:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/091304.427:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/091620.078:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/091620.080:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/091620.138:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/091620.138:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/100842.159:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/100842.164:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/100842.239:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/100842.239:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/100955.018:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/100955.018:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/100955.083:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/100955.083:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/103421.113:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/103421.118:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/103421.190:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[1209/103421.190:ERROR:gpu\ipc\service\gpu_channel_manager.cc:980] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
